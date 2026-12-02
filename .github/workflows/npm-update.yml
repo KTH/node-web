@@ -29,7 +29,7 @@ jobs:
       - name: Audit before
         run: npm audit --json > audit-before.json || true
 
-      - run: npx npm-check-updates -u -t minor --cooldown 1
+      - run: npx npm-check-updates -u -t minor --cooldown 2
       - run: npm install
 
       - run: npm audit fix || echo "Audit fix completed with warnings"
