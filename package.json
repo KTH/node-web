@@ -26,7 +26,7 @@
     "test:integration-in-docker": "docker build --progress plain -t node-web . && bash -c 'LOCAL_IMAGE_ID=node-web docker compose -f docker-compose-integration-tests.yml up --abort-on-container-exit --build --no-log-prefix --remove-orphans  --always-recreate-deps --force-recreate'"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.16",
+    "@babel/runtime": "^7.29.17",
     "@kth/api-call": "^4.5.3",
     "@kth/appinsights": "^1.1.1",
     "@kth/cortina-block": "^7.2.1",
@@ -52,18 +52,18 @@
     "react-router": "^7.18.7"
   },
   "devDependencies": {
-    "@babel/cli": "^7.29.7",
-    "@babel/core": "^7.29.16",
-    "@babel/plugin-transform-runtime": "^7.29.7",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/preset-react": "^7.29.7",
+    "@babel/cli": "^7.29.17",
+    "@babel/core": "^7.29.17",
+    "@babel/plugin-transform-runtime": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
     "@kth/eslint-config-kth": "^4.1.1",
     "@testing-library/jest-dom": "^6.10.0",
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
     "babel-loader": "^10.1.1",
     "browserslist": "^4.29.6",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "css-loader": "^7.1.5",
     "eslint": "^9.39.5",
     "file-loader": "^6.2.0",
