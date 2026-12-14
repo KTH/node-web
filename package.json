@@ -26,14 +26,14 @@
     "test:integration-in-docker": "docker build --progress plain -t node-web . && bash -c 'LOCAL_IMAGE_ID=node-web docker compose -f docker-compose-integration-tests.yml up --abort-on-container-exit --build --no-log-prefix --remove-orphans  --always-recreate-deps --force-recreate'"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.17",
+    "@babel/runtime": "^7.29.19",
     "@kth/api-call": "^4.5.3",
     "@kth/appinsights": "^1.1.1",
     "@kth/cortina-block": "^7.2.1",
     "@kth/kth-node-passport-oidc": "^6.0.1",
     "@kth/kth-node-web-common": "^11.0.1",
     "@kth/log": "^4.0.9",
-    "@kth/monitor": "^4.3.3",
+    "@kth/monitor": "^4.4.0",
     "@kth/session": "^3.2.2",
     "@kth/style": "^1.15.1",
     "cookie-parser": "^1.4.7",
@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@babel/cli": "^7.29.17",
-    "@babel/core": "^7.29.17",
+    "@babel/core": "^7.29.19",
     "@babel/plugin-transform-runtime": "^7.29.18",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-react": "^7.29.17",
